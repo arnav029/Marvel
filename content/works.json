@@ -1,0 +1,477 @@
+[
+  {
+    "id": "fantasy",
+    "name": "Amazing Fantasy #15",
+    "world": "prime",
+    "year": 1962,
+    "summary": "A science demonstration gives a teenager a strange new relationship with gravity.",
+    "cast": ["peter-prime"],
+    "order": null,
+    "url": "https://share.marvel.com/comics/discover/109/amazing-spider-man-must-reads"
+  },
+  {
+    "id": "suspense",
+    "name": "Tales of Suspense #39",
+    "world": "prime",
+    "year": 1963,
+    "summary": "An engineer in captivity builds a suit that can keep him alive.",
+    "cast": ["tony-prime"],
+    "order": null,
+    "url": "https://share.marvel.com/comics/discover/97/iron-man-must-reads"
+  },
+  {
+    "id": "captain",
+    "name": "Captain America Comics #1",
+    "world": "prime",
+    "year": 1941,
+    "summary": "A wartime experiment gives a determined volunteer the strength to serve.",
+    "cast": ["steve-prime"],
+    "order": null,
+    "url": null
+  },
+  {
+    "id": "journey",
+    "name": "Journey into Mystery #83",
+    "world": "prime",
+    "year": 1962,
+    "summary": "A discovery in a Norwegian cave brings the thunder god into the modern world.",
+    "cast": ["thor-prime"],
+    "order": null,
+    "url": null
+  },
+  {
+    "id": "trickster",
+    "name": "Journey into Mystery #85",
+    "world": "prime",
+    "year": 1962,
+    "summary": "Asgard’s trickster sets his sights on Thor in New York.",
+    "cast": ["loki-prime", "thor-prime"],
+    "order": null,
+    "url": null
+  },
+  {
+    "id": "strange-tales",
+    "name": "Strange Tales #110",
+    "world": "prime",
+    "year": 1963,
+    "summary": "A mysterious doctor takes a case that leads him into a patient’s dreams.",
+    "cast": ["stephen-prime"],
+    "order": null,
+    "url": null
+  },
+  {
+    "id": "mutants",
+    "name": "X-Men #4",
+    "world": "prime",
+    "year": 1964,
+    "summary": "The X-Men face Magneto and his new Brotherhood, including two siblings.",
+    "cast": ["wanda-prime", "pietro-prime", "erik-prime"],
+    "order": null,
+    "url": null
+  },
+  {
+    "id": "claws",
+    "name": "The Incredible Hulk #181",
+    "world": "prime",
+    "year": 1974,
+    "summary": "A Canadian operative steps into a clash between Hulk and the Wendigo.",
+    "cast": ["logan-prime", "bruce-prime"],
+    "order": null,
+    "url": null
+  },
+  {
+    "id": "merc",
+    "name": "The New Mutants #98",
+    "world": "prime",
+    "year": 1991,
+    "summary": "A mercenary arrives on a mission involving Cable.",
+    "cast": ["wade-prime"],
+    "order": null,
+    "url": null
+  },
+  {
+    "id": "gamma",
+    "name": "The Incredible Hulk #1",
+    "world": "prime",
+    "year": 1962,
+    "summary": "A physicist rushes into a bomb test to rescue a teenager.",
+    "cast": ["bruce-prime"],
+    "order": null,
+    "url": null
+  },
+  {
+    "id": "spy",
+    "name": "Tales of Suspense #52",
+    "world": "prime",
+    "year": 1964,
+    "summary": "A spy takes on an assignment involving Stark Industries.",
+    "cast": ["natasha-prime", "tony-prime"],
+    "order": null,
+    "url": null
+  },
+  {
+    "id": "archer",
+    "name": "Tales of Suspense #57",
+    "world": "prime",
+    "year": 1964,
+    "summary": "A carnival marksman tries to make a name for himself as a costumed hero.",
+    "cast": ["clint-prime", "natasha-prime", "tony-prime"],
+    "order": null,
+    "url": null
+  },
+  {
+    "id": "panther",
+    "name": "Fantastic Four #52",
+    "world": "prime",
+    "year": 1966,
+    "summary": "An invitation to Wakanda turns into a formidable test for the Fantastic Four.",
+    "cast": ["tchalla-prime", "reed-prime"],
+    "order": null,
+    "url": null
+  },
+  {
+    "id": "four",
+    "name": "Fantastic Four #1",
+    "world": "prime",
+    "year": 1961,
+    "summary": "Four explorers return from a space flight with startling new abilities.",
+    "cast": ["reed-prime", "sue-prime"],
+    "order": null,
+    "url": null
+  },
+  {
+    "id": "xmen",
+    "name": "X-Men #1",
+    "world": "prime",
+    "year": 1963,
+    "summary": "A new student joins Xavier’s school as Magneto threatens a military base.",
+    "cast": ["charles-prime", "jean-prime", "scott-prime", "erik-prime"],
+    "order": null,
+    "url": null
+  },
+  {
+    "id": "assemble",
+    "name": "The Avengers #1",
+    "world": "prime",
+    "year": 1963,
+    "summary": "Loki’s scheme brings some unlikely allies together.",
+    "cast": ["loki-prime", "thor-prime", "tony-prime", "bruce-prime"],
+    "order": null,
+    "url": null
+  },
+  {
+    "id": "goblin",
+    "name": "The Amazing Spider-Man #14",
+    "world": "prime",
+    "year": 1964,
+    "summary": "A green figure with a flying broomstick draws Peter into a movie production.",
+    "cast": ["peter-prime", "norman-prime"],
+    "order": null,
+    "url": null
+  },
+  {
+    "id": "octopus",
+    "name": "The Amazing Spider-Man #3",
+    "world": "prime",
+    "year": 1963,
+    "summary": "A laboratory accident creates a four-armed adversary for Spider-Man.",
+    "cast": ["peter-prime", "otto-prime"],
+    "order": null,
+    "url": null
+  },
+  {
+    "id": "meeting",
+    "name": "Spider-Men #1–5",
+    "world": "prime",
+    "year": 2012,
+    "summary": "Peter Parker pursues Mysterio and encounters a very different New York.",
+    "cast": ["peter-prime", "miles-ultimate"],
+    "order": null,
+    "url": "https://www.comics.org/issue/2819594/"
+  },
+  {
+    "id": "web",
+    "name": "Spider-Verse · The Amazing Spider-Man #9–15",
+    "world": "prime",
+    "year": 2014,
+    "summary": "Spider-heroes from across realities rally against a common threat.",
+    "cast": [
+      "peter-prime",
+      "gwen-sixty-five",
+      "miguel-future",
+      "miles-ultimate"
+    ],
+    "order": null,
+    "url": "https://share.marvel.com/comics/discover/1020/spider-verse-the-complete-event"
+  },
+  {
+    "id": "ultimate-one",
+    "name": "Ultimate Spider-Man #1–7",
+    "world": "ultimate",
+    "year": 2000,
+    "summary": "A new generation meets a Peter Parker whose story begins with an Oscorp experiment.",
+    "cast": ["peter-ultimate", "norman-ultimate"],
+    "order": null,
+    "url": null
+  },
+  {
+    "id": "fallout",
+    "name": "Ultimate Fallout #4",
+    "world": "ultimate",
+    "year": 2011,
+    "summary": "A new figure in a familiar costume takes to the streets.",
+    "cast": ["miles-ultimate"],
+    "order": null,
+    "url": null
+  },
+  {
+    "id": "miles-one",
+    "name": "Ultimate Comics Spider-Man #1",
+    "world": "ultimate",
+    "year": 2011,
+    "summary": "Miles Morales wins a place at a new school. A visit to his uncle brings an even bigger change.",
+    "cast": ["miles-ultimate"],
+    "order": null,
+    "url": "https://marvelreading.com/index.php/listing/ultimate-comics-spider-man-2011-1"
+  },
+  {
+    "id": "edge",
+    "name": "Edge of Spider-Verse #2",
+    "world": "sixty-five",
+    "year": 2014,
+    "summary": "Gwen Stacy has a band rehearsal to get to and a city to protect.",
+    "cast": ["gwen-sixty-five"],
+    "order": null,
+    "url": "https://share.marvel.com/comics/discover/1029/ghost-spider"
+  },
+  {
+    "id": "gwen-one",
+    "name": "Spider-Gwen #1",
+    "world": "sixty-five",
+    "year": 2015,
+    "summary": "Back in her own city, Gwen tries to balance police pressure and band politics.",
+    "cast": ["gwen-sixty-five"],
+    "order": null,
+    "url": "https://share.marvel.com/comics/discover/1029/ghost-spider"
+  },
+  {
+    "id": "future-one",
+    "name": "Spider-Man 2099 #1–3",
+    "world": "future",
+    "year": 1992,
+    "summary": "A geneticist at Alchemax tries to undo an experiment using his own DNA.",
+    "cast": ["miguel-future"],
+    "order": null,
+    "url": "https://thecosmiccircus.com/spider-verse-reading-guide/"
+  },
+  {
+    "id": "iron",
+    "name": "Iron Man",
+    "world": "mcu",
+    "year": 2008,
+    "summary": "Tony Stark turns a desperate engineering project into a new purpose.",
+    "cast": ["tony-mcu"],
+    "order": 2,
+    "url": "https://www.marvel.com/movies/iron-man"
+  },
+  {
+    "id": "hulk",
+    "name": "The Incredible Hulk",
+    "world": "mcu",
+    "year": 2008,
+    "summary": "A scientist in hiding looks for a way to control the effects of gamma exposure.",
+    "cast": ["bruce-mcu"],
+    "order": 4,
+    "url": "https://www.marvel.com/movies/the-incredible-hulk"
+  },
+  {
+    "id": "iron-two",
+    "name": "Iron Man 2",
+    "world": "mcu",
+    "year": 2010,
+    "summary": "Facing pressure to hand over his technology, Tony meets an undercover operative.",
+    "cast": ["tony-mcu", "natasha-mcu"],
+    "order": 3,
+    "url": "https://www.marvel.com/movies/iron-man-2"
+  },
+  {
+    "id": "asgard",
+    "name": "Thor",
+    "world": "mcu",
+    "year": 2011,
+    "summary": "A reckless prince finds himself far from Asgard and without his usual powers.",
+    "cast": ["thor-mcu", "loki-mcu", "clint-mcu"],
+    "order": 5,
+    "url": "https://www.marvel.com/movies/thor"
+  },
+  {
+    "id": "first",
+    "name": "Captain America: The First Avenger",
+    "world": "mcu",
+    "year": 2011,
+    "summary": "During World War II, a Brooklyn volunteer joins an experimental military program.",
+    "cast": ["steve-mcu"],
+    "order": 1,
+    "url": "https://www.marvel.com/movies/captain-america-the-first-avenger"
+  },
+  {
+    "id": "avengers",
+    "name": "Marvel’s The Avengers",
+    "world": "mcu",
+    "year": 2012,
+    "summary": "Nick Fury brings six very different heroes together when Loki comes to Earth.",
+    "cast": [
+      "tony-mcu",
+      "steve-mcu",
+      "bruce-mcu",
+      "thor-mcu",
+      "loki-mcu",
+      "natasha-mcu",
+      "clint-mcu"
+    ],
+    "order": 6,
+    "url": "https://www.marvel.com/movies/the-avengers"
+  },
+  {
+    "id": "ultron",
+    "name": "Avengers: Age of Ultron",
+    "world": "mcu",
+    "year": 2015,
+    "summary": "The team confronts an artificial intelligence with its own idea of peace.",
+    "cast": [
+      "tony-mcu",
+      "steve-mcu",
+      "bruce-mcu",
+      "thor-mcu",
+      "natasha-mcu",
+      "clint-mcu",
+      "wanda-mcu",
+      "pietro-mcu"
+    ],
+    "order": 7,
+    "url": "https://www.marvel.com/movies/avengers-age-of-ultron"
+  },
+  {
+    "id": "civil",
+    "name": "Captain America: Civil War",
+    "world": "mcu",
+    "year": 2016,
+    "summary": "New rules divide the Avengers and pull two newcomers into the dispute.",
+    "cast": [
+      "steve-mcu",
+      "tony-mcu",
+      "natasha-mcu",
+      "clint-mcu",
+      "peter-mcu",
+      "tchalla-mcu",
+      "wanda-mcu"
+    ],
+    "order": 8,
+    "url": "https://www.marvel.com/movies/captain-america-civil-war"
+  },
+  {
+    "id": "doctor",
+    "name": "Doctor Strange",
+    "world": "mcu",
+    "year": 2016,
+    "summary": "A surgeon looking for a cure discovers the mystic arts.",
+    "cast": ["stephen-mcu"],
+    "order": 10,
+    "url": "https://www.marvel.com/movies/doctor-strange"
+  },
+  {
+    "id": "wakanda",
+    "name": "Black Panther",
+    "world": "mcu",
+    "year": 2018,
+    "summary": "T’Challa returns to Wakanda to face the demands of leadership.",
+    "cast": ["tchalla-mcu"],
+    "order": 9,
+    "url": "https://www.marvel.com/movies/black-panther"
+  },
+  {
+    "id": "home",
+    "name": "Spider-Man: No Way Home",
+    "world": "mcu",
+    "year": 2021,
+    "summary": "Peter turns to Doctor Strange for help with a problem that has become very public.",
+    "cast": ["peter-mcu", "stephen-mcu"],
+    "order": 11,
+    "url": "https://www.marvel.com/movies/spider-man-no-way-home"
+  },
+  {
+    "id": "madness",
+    "name": "Doctor Strange in the Multiverse of Madness",
+    "world": "mcu",
+    "year": 2022,
+    "summary": "A young traveler draws Strange into a journey between realities.",
+    "cast": ["stephen-mcu", "wanda-mcu"],
+    "order": 12,
+    "url": "https://www.marvel.com/movies/doctor-strange-in-the-multiverse-of-madness"
+  },
+  {
+    "id": "into",
+    "name": "Spider-Man: Into the Spider-Verse",
+    "world": "animated",
+    "year": 2018,
+    "summary": "Brooklyn teenager Miles Morales discovers there are many ways to wear the mask.",
+    "cast": ["miles-animated", "peter-animated", "gwen-animated"],
+    "order": 1,
+    "url": "https://www.sonypictures.com/movies/spidermanintothespiderverse"
+  },
+  {
+    "id": "across",
+    "name": "Spider-Man: Across the Spider-Verse",
+    "world": "animated",
+    "year": 2023,
+    "summary": "Gwen introduces Miles to a network of Spider-heroes with a complicated mission.",
+    "cast": [
+      "miles-animated",
+      "gwen-animated",
+      "peter-animated",
+      "miguel-animated"
+    ],
+    "order": 2,
+    "url": "https://www.sonypictures.com/movies/spidermanacrossthespiderverse"
+  },
+  {
+    "id": "spider",
+    "name": "Spider-Man",
+    "world": "raimi",
+    "year": 2002,
+    "summary": "On a class trip Peter Parker encounters a genetically altered spider.",
+    "cast": ["peter-raimi", "norman-raimi"],
+    "order": 1,
+    "url": "https://www.sonypictures.com/movies/spiderman"
+  },
+  {
+    "id": "spider-two",
+    "name": "Spider-Man 2",
+    "world": "raimi",
+    "year": 2004,
+    "summary": "Peter struggles to hold his life together as a scientist attempts a daring fusion experiment.",
+    "cast": ["peter-raimi", "otto-raimi"],
+    "order": 2,
+    "url": "https://www.sonypictures.com/movies/spiderman2"
+  },
+  {
+    "id": "amazing",
+    "name": "The Amazing Spider-Man",
+    "world": "webb",
+    "year": 2012,
+    "summary": "A visit to Oscorp ties Peter’s family history to a scientist’s research.",
+    "cast": ["peter-webb", "gwen-webb"],
+    "order": 1,
+    "url": "https://www.sonypictures.com/movies/theamazingspiderman"
+  },
+  {
+    "id": "amazing-two",
+    "name": "The Amazing Spider-Man 2",
+    "world": "webb",
+    "year": 2014,
+    "summary": "Peter and Gwen face choices about their future as a new electrical threat emerges.",
+    "cast": ["peter-webb", "gwen-webb"],
+    "order": 2,
+    "url": "https://www.sonypictures.com/movies/theamazingspiderman2"
+  }
+]

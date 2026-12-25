@@ -1,0 +1,50 @@
+[
+  {
+    "id": "visitors",
+    "work": "home",
+    "text": "The spell brings two other Peter Parkers into the MCU. The three collaborate on cures for the displaced visitors.",
+    "cast": ["peter-raimi", "peter-webb", "otto-raimi", "norman-raimi"],
+    "status": "published",
+    "requires": ["home"]
+  },
+  {
+    "id": "sacrifice",
+    "work": "avengers",
+    "text": "Tony steers the missile through the portal above Manhattan, and Hulk catches him on the way down.",
+    "cast": [],
+    "status": "published",
+    "requires": ["avengers"]
+  },
+  {
+    "id": "uncle",
+    "work": "fantasy",
+    "text": "Peter recognizes the burglar he let escape as the man who killed Uncle Ben.",
+    "cast": [],
+    "status": "published",
+    "requires": ["fantasy"]
+  },
+  {
+    "id": "leap",
+    "work": "into",
+    "text": "Miles takes his leap from a skyscraper in a suit he has made his own.",
+    "cast": [],
+    "status": "published",
+    "requires": ["into"]
+  },
+  {
+    "id": "brother",
+    "work": "ultron",
+    "text": "Pietro shields Clint and a child from gunfire at the cost of his life.",
+    "cast": [],
+    "status": "published",
+    "requires": ["ultron"]
+  },
+  {
+    "id": "incursion",
+    "work": "madness",
+    "text": "On Earth-838, the Illuminati reveal that their Strange caused an incursion.",
+    "cast": [],
+    "status": "published",
+    "requires": ["madness"]
+  }
+]

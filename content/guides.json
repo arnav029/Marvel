@@ -1,0 +1,130 @@
+[
+  {
+    "id": "spider-verse",
+    "name": "Into the Spider-Verse",
+    "summary": "Meet the people behind the mask, from Queens to Brooklyn and beyond.",
+    "art": 0,
+    "steps": [
+      {
+        "work": "fantasy",
+        "note": "Start with Peter’s first lesson in responsibility."
+      },
+      {
+        "work": "miles-one",
+        "note": "See how Miles arrives at the same powers from a different starting point."
+      },
+      {
+        "work": "edge",
+        "note": "Meet the drummer who wears the mask on Earth-65."
+      },
+      {
+        "work": "into",
+        "note": "Look for the ways animation reinvents these three stories."
+      },
+      {
+        "work": "across",
+        "note": "Follow the different answers to what a Spider-hero owes their world."
+      }
+    ]
+  },
+  {
+    "id": "multiverse",
+    "name": "Multiverse 101",
+    "summary": "Learn how a shared name, an adaptation and a crossover differ.",
+    "art": 1,
+    "steps": [
+      {
+        "work": "ultimate-one",
+        "note": "Compare a new take on Peter with the original comics."
+      },
+      {
+        "work": "meeting",
+        "note": "See how two comic continuities can meet."
+      },
+      {
+        "work": "doctor",
+        "note": "Meet the MCU’s guide to alternate dimensions."
+      },
+      {
+        "work": "madness",
+        "note": "Listen for the number used for Strange’s home reality."
+      }
+    ]
+  },
+  {
+    "id": "asgard-guide",
+    "name": "The Realms of Asgard",
+    "summary": "Trace the rivalry between the thunder god and the trickster.",
+    "art": 2,
+    "steps": [
+      {
+        "work": "journey",
+        "note": "Find the hammer in Thor’s first modern Marvel adventure."
+      },
+      {
+        "work": "trickster",
+        "note": "See how Loki tests his rival."
+      },
+      {
+        "work": "assemble",
+        "note": "Follow their conflict into the Avengers’ first mission."
+      },
+      {
+        "work": "asgard",
+        "note": "Switch to film and compare how Thor’s exile works."
+      },
+      {
+        "work": "avengers",
+        "note": "Watch how Loki brings a different team together."
+      }
+    ]
+  },
+  {
+    "id": "beginnings",
+    "name": "The Avengers Initiative",
+    "summary": "Follow the first MCU team from separate origins to a shared mission.",
+    "art": 1,
+    "steps": [
+      {
+        "work": "iron",
+        "note": "Learn what keeps Tony’s armor running."
+      },
+      {
+        "work": "first",
+        "note": "Meet the soldier behind the shield."
+      },
+      {
+        "work": "asgard",
+        "note": "Discover why Thor’s family matters to Earth."
+      },
+      {
+        "work": "avengers",
+        "note": "See how those separate threads come together."
+      }
+    ]
+  },
+  {
+    "id": "new-york",
+    "name": "Three Faces of Peter Parker",
+    "summary": "Compare three live-action interpretations of a hero from Queens.",
+    "art": 0,
+    "steps": [
+      {
+        "work": "spider",
+        "note": "Watch for the way Peter produces his webs."
+      },
+      {
+        "work": "amazing",
+        "note": "Look for the role of research in this Peter’s origin."
+      },
+      {
+        "work": "civil",
+        "note": "Meet a Peter whose career is already underway."
+      },
+      {
+        "work": "home",
+        "note": "Find out how a private decision can ripple through the multiverse."
+      }
+    ]
+  }
+]

@@ -1,0 +1,482 @@
+[
+  {
+    "id": "peter-prime",
+    "person": "peter",
+    "world": "prime",
+    "team": "",
+    "mantle": "Spider-Man",
+    "origin": "A radioactive spider bites a student at a science exhibition.",
+    "abilities": "Wall-crawling, spider-sense and mechanical web-shooters",
+    "limit": "Web fluid can run out."
+  },
+  {
+    "id": "tony-prime",
+    "person": "tony",
+    "world": "prime",
+    "team": "Avengers",
+    "mantle": "Iron Man",
+    "origin": "Wounded in captivity, Tony constructs armor with a fellow prisoner.",
+    "abilities": "Powered armor, flight and engineering",
+    "limit": "His suit needs an energy supply."
+  },
+  {
+    "id": "steve-prime",
+    "person": "steve",
+    "world": "prime",
+    "team": "",
+    "mantle": "Captain America",
+    "origin": "A volunteer joins a wartime super-soldier program.",
+    "abilities": "Enhanced strength, endurance and shield combat",
+    "limit": "Still vulnerable to injury."
+  },
+  {
+    "id": "thor-prime",
+    "person": "thor",
+    "world": "prime",
+    "team": "Avengers",
+    "mantle": "God of Thunder",
+    "origin": "The hammer Mjolnir brings the thunder god into the modern era.",
+    "abilities": "Lightning, strength and flight with Mjolnir",
+    "limit": "The hammer has a worthiness condition."
+  },
+  {
+    "id": "loki-prime",
+    "person": "loki",
+    "world": "prime",
+    "team": "",
+    "mantle": "God of Mischief",
+    "origin": "An Asgardian rivalry follows Thor to Earth.",
+    "abilities": "Illusions and deception",
+    "limit": "An illusion can be seen through."
+  },
+  {
+    "id": "stephen-prime",
+    "person": "stephen",
+    "world": "prime",
+    "team": "",
+    "mantle": "Doctor Strange",
+    "origin": "A master of the mystic arts investigates supernatural disturbances.",
+    "abilities": "Astral projection and spellcasting",
+    "limit": "His physical body needs protection during projection."
+  },
+  {
+    "id": "wanda-prime",
+    "person": "wanda",
+    "world": "prime",
+    "team": "",
+    "mantle": "Scarlet Witch",
+    "origin": "A reluctant member of Magneto’s Brotherhood alongside her twin.",
+    "abilities": "Hexes that alter the odds",
+    "limit": "Early hexes can be unpredictable."
+  },
+  {
+    "id": "pietro-prime",
+    "person": "pietro",
+    "world": "prime",
+    "team": "",
+    "mantle": "Quicksilver",
+    "origin": "A super-fast recruit to the Brotherhood.",
+    "abilities": "Superhuman speed",
+    "limit": "Speed does not confer invulnerability."
+  },
+  {
+    "id": "erik-prime",
+    "person": "erik",
+    "world": "prime",
+    "team": "",
+    "mantle": "Magneto",
+    "origin": "A mutant with magnetic powers confronts Xavier’s students.",
+    "abilities": "Manipulation of magnetic fields",
+    "limit": "Nonmetallic targets complicate direct attacks."
+  },
+  {
+    "id": "logan-prime",
+    "person": "logan",
+    "world": "prime",
+    "team": "",
+    "mantle": "Wolverine",
+    "origin": "A Canadian operative is sent to intervene in a battle.",
+    "abilities": "Retractable claws and close combat",
+    "limit": "Greater physical force can knock him out."
+  },
+  {
+    "id": "bruce-prime",
+    "person": "bruce",
+    "world": "prime",
+    "team": "Avengers",
+    "mantle": "Hulk",
+    "origin": "An explosion exposes a researcher to gamma rays.",
+    "abilities": "Immense strength as the Hulk",
+    "limit": "Limited control over transformation."
+  },
+  {
+    "id": "wade-prime",
+    "person": "wade",
+    "world": "prime",
+    "team": "",
+    "mantle": "Deadpool",
+    "origin": "A hired operative takes a contract targeting Cable.",
+    "abilities": "Weapons, agility and hand-to-hand combat",
+    "limit": "Can be physically restrained."
+  },
+  {
+    "id": "natasha-prime",
+    "person": "natasha",
+    "world": "prime",
+    "team": "",
+    "mantle": "Black Widow",
+    "origin": "A trained spy enters the world of industrial espionage.",
+    "abilities": "Infiltration and tactical deception",
+    "limit": "An exposed cover compromises her mission."
+  },
+  {
+    "id": "clint-prime",
+    "person": "clint",
+    "world": "prime",
+    "team": "",
+    "mantle": "Hawkeye",
+    "origin": "A carnival marksman invents a costumed persona.",
+    "abilities": "Archery and specialty arrows",
+    "limit": "A finite supply of arrows."
+  },
+  {
+    "id": "tchalla-prime",
+    "person": "tchalla",
+    "world": "prime",
+    "team": "",
+    "mantle": "Black Panther",
+    "origin": "A Wakandan protector tests his abilities against other heroes.",
+    "abilities": "Enhanced agility and tactical planning",
+    "limit": "His duty to Wakanda shapes his choices."
+  },
+  {
+    "id": "reed-prime",
+    "person": "reed",
+    "world": "prime",
+    "team": "Fantastic Four",
+    "mantle": "Mister Fantastic",
+    "origin": "Cosmic rays alter his body on a space flight.",
+    "abilities": "Elasticity and scientific invention",
+    "limit": "His body can stretch only so far."
+  },
+  {
+    "id": "sue-prime",
+    "person": "sue",
+    "world": "prime",
+    "team": "Fantastic Four",
+    "mantle": "Invisible Girl",
+    "origin": "A space mission exposes her to cosmic rays.",
+    "abilities": "Invisibility",
+    "limit": "Invisibility does not silence movement."
+  },
+  {
+    "id": "charles-prime",
+    "person": "charles",
+    "world": "prime",
+    "team": "X-Men",
+    "mantle": "Professor X",
+    "origin": "A mutant telepath founds a school for gifted students.",
+    "abilities": "Telepathic communication",
+    "limit": "Mental power does not protect him from physical danger."
+  },
+  {
+    "id": "jean-prime",
+    "person": "jean",
+    "world": "prime",
+    "team": "X-Men",
+    "mantle": "Marvel Girl",
+    "origin": "A mutant joins Xavier’s first class.",
+    "abilities": "Telekinesis",
+    "limit": "Controlling objects requires concentration."
+  },
+  {
+    "id": "scott-prime",
+    "person": "scott",
+    "world": "prime",
+    "team": "X-Men",
+    "mantle": "Cyclops",
+    "origin": "A mutant trains under Charles Xavier.",
+    "abilities": "Concussive optic blasts",
+    "limit": "Needs special lenses to contain the beams."
+  },
+  {
+    "id": "norman-prime",
+    "person": "norman",
+    "world": "prime",
+    "team": "",
+    "mantle": "Green Goblin",
+    "origin": "A masked villain deploys experimental weapons against Spider-Man.",
+    "abilities": "Aerial attacks and explosives",
+    "limit": "Relies on specialized equipment."
+  },
+  {
+    "id": "otto-prime",
+    "person": "otto",
+    "world": "prime",
+    "team": "",
+    "mantle": "Doctor Octopus",
+    "origin": "A laboratory accident binds a scientist to his mechanical arms.",
+    "abilities": "Four independently controlled metal tentacles",
+    "limit": "His human body remains vulnerable."
+  },
+  {
+    "id": "miles-ultimate",
+    "person": "miles",
+    "world": "ultimate",
+    "team": "",
+    "mantle": "Spider-Man",
+    "origin": "A genetically modified spider bites Miles during a visit to his uncle.",
+    "abilities": "Camouflage, wall-crawling and bioelectric strikes",
+    "limit": "His new powers take practice to control."
+  },
+  {
+    "id": "gwen-sixty-five",
+    "person": "gwen",
+    "world": "sixty-five",
+    "team": "",
+    "mantle": "Spider-Woman",
+    "origin": "In this New York, the spider bites Gwen. She plays drums in the Mary Janes.",
+    "abilities": "Agility, wall-crawling and web-swinging",
+    "limit": "Police scrutiny complicates her double life."
+  },
+  {
+    "id": "miguel-future",
+    "person": "miguel",
+    "world": "future",
+    "team": "",
+    "mantle": "Spider-Man 2099",
+    "origin": "A sabotaged Alchemax experiment splices spider DNA into his own.",
+    "abilities": "Talons, enhanced vision and organic webbing",
+    "limit": "Bright light can overwhelm his eyes."
+  },
+  {
+    "id": "peter-ultimate",
+    "person": "peter",
+    "world": "ultimate",
+    "team": "",
+    "mantle": "Spider-Man",
+    "origin": "An experimental Oscorp spider bites a student on a field trip.",
+    "abilities": "Wall-crawling, spider-sense and mechanical web-shooters",
+    "limit": "Web fluid can run out."
+  },
+  {
+    "id": "norman-ultimate",
+    "person": "norman",
+    "world": "ultimate",
+    "team": "",
+    "mantle": "Green Goblin",
+    "origin": "An Oscorp executive experiments with the Oz formula.",
+    "abilities": "Transformation and superhuman strength",
+    "limit": "The experiment destabilizes him."
+  },
+  {
+    "id": "tony-mcu",
+    "person": "tony",
+    "world": "mcu",
+    "team": "Avengers",
+    "mantle": "Iron Man",
+    "origin": "Wounded in captivity, Tony constructs armor with a fellow prisoner.",
+    "abilities": "Powered armor, flight and engineering",
+    "limit": "His suit needs an energy supply."
+  },
+  {
+    "id": "bruce-mcu",
+    "person": "bruce",
+    "world": "mcu",
+    "team": "Avengers",
+    "mantle": "Hulk",
+    "origin": "An attempt to recreate a super-soldier experiment exposes Banner to gamma radiation.",
+    "abilities": "Immense strength as the Hulk",
+    "limit": "Limited control over transformation."
+  },
+  {
+    "id": "natasha-mcu",
+    "person": "natasha",
+    "world": "mcu",
+    "team": "Avengers",
+    "mantle": "Black Widow",
+    "origin": "An undercover S.H.I.E.L.D. agent enters Stark’s inner circle.",
+    "abilities": "Espionage and close combat",
+    "limit": "An exposed cover compromises her mission."
+  },
+  {
+    "id": "thor-mcu",
+    "person": "thor",
+    "world": "mcu",
+    "team": "Avengers",
+    "mantle": "God of Thunder",
+    "origin": "An Asgardian prince is sent to Earth to learn humility.",
+    "abilities": "Lightning, strength and flight with Mjolnir",
+    "limit": "The hammer has a worthiness condition."
+  },
+  {
+    "id": "loki-mcu",
+    "person": "loki",
+    "world": "mcu",
+    "team": "",
+    "mantle": "God of Mischief",
+    "origin": "An Asgardian rivalry follows Thor to Earth.",
+    "abilities": "Illusions and deception",
+    "limit": "An illusion can be seen through."
+  },
+  {
+    "id": "clint-mcu",
+    "person": "clint",
+    "world": "mcu",
+    "team": "Avengers",
+    "mantle": "Hawkeye",
+    "origin": "A S.H.I.E.L.D. marksman is assigned to a site in New Mexico.",
+    "abilities": "Archery and specialty arrows",
+    "limit": "A finite supply of arrows."
+  },
+  {
+    "id": "steve-mcu",
+    "person": "steve",
+    "world": "mcu",
+    "team": "Avengers",
+    "mantle": "Captain America",
+    "origin": "A volunteer joins a wartime super-soldier program.",
+    "abilities": "Enhanced strength, endurance and shield combat",
+    "limit": "Still vulnerable to injury."
+  },
+  {
+    "id": "wanda-mcu",
+    "person": "wanda",
+    "world": "mcu",
+    "team": "",
+    "mantle": "Scarlet Witch",
+    "origin": "A Sokovian volunteer undergoes experiments with her brother.",
+    "abilities": "Telekinesis and mental influence",
+    "limit": "Strong emotions can affect her focus."
+  },
+  {
+    "id": "pietro-mcu",
+    "person": "pietro",
+    "world": "mcu",
+    "team": "",
+    "mantle": "Quicksilver",
+    "origin": "A Sokovian volunteer gains speed through experimentation.",
+    "abilities": "Superhuman speed",
+    "limit": "Speed does not confer invulnerability."
+  },
+  {
+    "id": "peter-mcu",
+    "person": "peter",
+    "world": "mcu",
+    "team": "",
+    "mantle": "Spider-Man",
+    "origin": "A teenager from Queens has been using homemade gear before Tony Stark visits.",
+    "abilities": "Wall-crawling, strength and engineered webs",
+    "limit": "Still learning to fight alongside a team."
+  },
+  {
+    "id": "tchalla-mcu",
+    "person": "tchalla",
+    "world": "mcu",
+    "team": "",
+    "mantle": "Black Panther",
+    "origin": "The prince of Wakanda takes his mission beyond his borders.",
+    "abilities": "Enhanced agility and a vibranium suit",
+    "limit": "His duty to Wakanda shapes his choices."
+  },
+  {
+    "id": "stephen-mcu",
+    "person": "stephen",
+    "world": "mcu",
+    "team": "",
+    "mantle": "Doctor Strange",
+    "origin": "After a crash damages his hands, a surgeon seeks healing at Kamar-Taj.",
+    "abilities": "Portals, astral projection and defensive spells",
+    "limit": "His physical body needs protection during projection."
+  },
+  {
+    "id": "miles-animated",
+    "person": "miles",
+    "world": "animated",
+    "team": "",
+    "mantle": "Spider-Man",
+    "origin": "A spider bites Miles during a graffiti outing in a subway tunnel.",
+    "abilities": "Camouflage, wall-crawling and bioelectric strikes",
+    "limit": "Initially struggles to trigger camouflage on demand."
+  },
+  {
+    "id": "peter-animated",
+    "person": "peter",
+    "world": "animated",
+    "team": "",
+    "mantle": "Spider-Man",
+    "origin": "Peter B. Parker is an experienced Spider-Man from another dimension.",
+    "abilities": "Spider-sense, wall-crawling and web-swinging",
+    "limit": "Time outside his home dimension causes glitches."
+  },
+  {
+    "id": "gwen-animated",
+    "person": "gwen",
+    "world": "animated",
+    "team": "",
+    "mantle": "Spider-Woman",
+    "origin": "A spider-powered drummer travels far from her own reality.",
+    "abilities": "Agility, wall-crawling and web-swinging",
+    "limit": "Travel between dimensions can cause glitches."
+  },
+  {
+    "id": "miguel-animated",
+    "person": "miguel",
+    "world": "animated",
+    "team": "",
+    "mantle": "Spider-Man 2099",
+    "origin": "A Spider-Man from the future organizes a society of Spider-heroes.",
+    "abilities": "Talons, strength and dimensional technology",
+    "limit": "Depends on technology for travel."
+  },
+  {
+    "id": "peter-raimi",
+    "person": "peter",
+    "world": "raimi",
+    "team": "",
+    "mantle": "Spider-Man",
+    "origin": "A genetically altered spider bites Peter on a school trip.",
+    "abilities": "Organic webbing, spider-sense and wall-crawling",
+    "limit": "Stress can disrupt his powers."
+  },
+  {
+    "id": "norman-raimi",
+    "person": "norman",
+    "world": "raimi",
+    "team": "",
+    "mantle": "Green Goblin",
+    "origin": "An industrialist tests an enhancement formula on himself.",
+    "abilities": "Enhanced strength, glider and explosives",
+    "limit": "The experiment affects his judgment."
+  },
+  {
+    "id": "otto-raimi",
+    "person": "otto",
+    "world": "raimi",
+    "team": "",
+    "mantle": "Doctor Octopus",
+    "origin": "A fusion demonstration goes wrong, damaging the system that controls his arms.",
+    "abilities": "Four independently controlled metal tentacles",
+    "limit": "His human body remains vulnerable."
+  },
+  {
+    "id": "peter-webb",
+    "person": "peter",
+    "world": "webb",
+    "team": "",
+    "mantle": "Spider-Man",
+    "origin": "Peter is bitten during a secret visit to an Oscorp lab.",
+    "abilities": "Wall-crawling, agility and mechanical web-shooters",
+    "limit": "Web-shooters can be damaged."
+  },
+  {
+    "id": "gwen-webb",
+    "person": "gwen",
+    "world": "webb",
+    "team": "",
+    "mantle": "Oscorp intern",
+    "origin": "A high school student interns at Oscorp.",
+    "abilities": "Research and laboratory science",
+    "limit": "No spider powers in this adaptation."
+  }
+]

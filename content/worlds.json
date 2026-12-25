@@ -1,0 +1,74 @@
+[
+  {
+    "id": "prime",
+    "name": "Earth-616",
+    "label": "Prime Universe",
+    "medium": "Comics",
+    "summary": "Marvel’s main comics continuity. New York’s rooftop heroes share a world with the Avengers, mutants and Asgardian gods.",
+    "aliases": "Marvel Comics • Main continuity",
+    "url": "https://share.marvel.com/comics/discover/1029/ghost-spider"
+  },
+  {
+    "id": "ultimate",
+    "name": "Earth-1610",
+    "label": "Ultimate Universe",
+    "medium": "Comics",
+    "summary": "The original Ultimate line retells familiar origins in a new century. This is where Miles Morales first picks up the Spider-Man mantle.",
+    "aliases": "Original Ultimate • Ultimate Comics",
+    "url": "https://marvelreading.com/index.php/listing/ultimate-comics-spider-man-2011-1"
+  },
+  {
+    "id": "sixty-five",
+    "name": "Earth-65",
+    "label": "Spider-Gwen",
+    "medium": "Comics",
+    "summary": "In this New York, Gwen Stacy balances her life behind a drum kit with her responsibility behind a mask.",
+    "aliases": "Ghost-Spider • Spider-Woman",
+    "url": "https://share.marvel.com/comics/discover/1029/ghost-spider"
+  },
+  {
+    "id": "mcu",
+    "name": "Earth-199999",
+    "label": "MCU",
+    "medium": "Live action",
+    "summary": "The shared screen continuity that began with Iron Man. Earth-199999 is a reference-book designation. Marvel Studios also uses Earth-616 within its own continuity.",
+    "aliases": "Earth-616 • Marvel Cinematic Universe • Marvel Studios",
+    "url": "https://gizmodo.com/mcu-timeline-earth-616-vs-earth-199999-confirmed-marvel-1850972538"
+  },
+  {
+    "id": "future",
+    "name": "Earth-928",
+    "label": "Marvel 2099",
+    "medium": "Comics",
+    "summary": "In the original 2099 comics, powerful corporations shape Nueva York. A geneticist finds himself living out a new version of the Spider-Man legend.",
+    "aliases": "Spider-Man 2099 • Original 2099",
+    "url": "https://thecosmiccircus.com/spider-verse-reading-guide/"
+  },
+  {
+    "id": "animated",
+    "name": "Spider-Verse",
+    "label": "Animated films",
+    "medium": "Animation",
+    "summary": "Follow Miles from Brooklyn into a constellation of stylized animated worlds. This entry groups the films as a continuity, including visitors from multiple Earths.",
+    "aliases": "Sony Animation • Miles Morales",
+    "url": "https://www.sonypictures.com/movies/spidermanintothespiderverse"
+  },
+  {
+    "id": "raimi",
+    "name": "Raimi trilogy",
+    "label": "Spider-Man",
+    "medium": "Live action",
+    "summary": "A photographer, a family in Queens and a very unusual spider. Sam Raimi’s films follow Peter from school into the working world.",
+    "aliases": "Tobey Maguire • Sam Raimi",
+    "url": "https://www.sonypictures.com/movies/spiderman"
+  },
+  {
+    "id": "webb",
+    "name": "Amazing films",
+    "label": "The Amazing Spider-Man",
+    "medium": "Live action",
+    "summary": "Marc Webb’s films follow a curious Peter Parker as he investigates his family’s ties to Oscorp.",
+    "aliases": "Andrew Garfield • Marc Webb",
+    "url": "https://www.sonypictures.com/movies/theamazingspiderman"
+  }
+]

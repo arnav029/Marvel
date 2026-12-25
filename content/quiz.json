@@ -1,0 +1,177 @@
+[
+  {
+    "id": "quiz-peter",
+    "question": "Who goes by Spider-Man in Amazing Fantasy #15 (1962)?",
+    "answer": "peter",
+    "options": ["peter", "miguel", "stephen", "natasha"],
+    "source": "fantasy"
+  },
+  {
+    "id": "quiz-miles",
+    "question": "Who goes by Spider-Man in Ultimate Fallout #4 (2011)?",
+    "answer": "miles",
+    "options": ["miles", "tony", "wanda", "clint"],
+    "source": "fallout"
+  },
+  {
+    "id": "quiz-gwen",
+    "question": "Who plays drums for the Mary Janes on Earth-65?",
+    "answer": "gwen",
+    "options": ["gwen", "steve", "pietro", "tchalla"],
+    "source": "edge"
+  },
+  {
+    "id": "quiz-miguel",
+    "question": "Which geneticist becomes Spider-Man in the original 2099 comics?",
+    "answer": "miguel",
+    "options": ["miguel", "thor", "logan", "reed"],
+    "source": "future-one"
+  },
+  {
+    "id": "quiz-tony",
+    "question": "Who goes by Iron Man in Tales of Suspense #39 (1963)?",
+    "answer": "tony",
+    "options": ["tony", "loki", "wade", "sue"],
+    "source": "suspense"
+  },
+  {
+    "id": "quiz-steve",
+    "question": "Who volunteers for a wartime super-soldier program in Captain America Comics #1?",
+    "answer": "steve",
+    "options": ["steve", "stephen", "bruce", "charles"],
+    "source": "captain"
+  },
+  {
+    "id": "quiz-thor",
+    "question": "Which hero is linked to the hammer Mjolnir?",
+    "answer": "thor",
+    "options": ["thor", "wanda", "natasha", "jean"],
+    "source": "journey"
+  },
+  {
+    "id": "quiz-loki",
+    "question": "Who goes by God of Mischief in Journey into Mystery #85 (1962)?",
+    "answer": "loki",
+    "options": ["loki", "pietro", "clint", "scott"],
+    "source": "trickster"
+  },
+  {
+    "id": "quiz-stephen",
+    "question": "Who goes by Doctor Strange in Strange Tales #110 (1963)?",
+    "answer": "stephen",
+    "options": ["stephen", "logan", "tchalla", "erik"],
+    "source": "strange-tales"
+  },
+  {
+    "id": "quiz-wanda",
+    "question": "Which twin uses hexes in X-Men #4?",
+    "answer": "wanda",
+    "options": ["wanda", "wade", "reed", "norman"],
+    "source": "mutants"
+  },
+  {
+    "id": "quiz-pietro",
+    "question": "Who goes by Quicksilver in X-Men #4 (1964)?",
+    "answer": "pietro",
+    "options": ["pietro", "bruce", "sue", "otto"],
+    "source": "mutants"
+  },
+  {
+    "id": "quiz-logan",
+    "question": "Who goes by Wolverine in The Incredible Hulk #181 (1974)?",
+    "answer": "logan",
+    "options": ["logan", "natasha", "charles", "peter"],
+    "source": "claws"
+  },
+  {
+    "id": "quiz-wade",
+    "question": "Who goes by Deadpool in The New Mutants #98 (1991)?",
+    "answer": "wade",
+    "options": ["wade", "clint", "jean", "miles"],
+    "source": "merc"
+  },
+  {
+    "id": "quiz-bruce",
+    "question": "Who rushes into a gamma bomb test to save a teenager?",
+    "answer": "bruce",
+    "options": ["bruce", "tchalla", "scott", "gwen"],
+    "source": "gamma"
+  },
+  {
+    "id": "quiz-natasha",
+    "question": "Who goes by Black Widow in Tales of Suspense #52 (1964)?",
+    "answer": "natasha",
+    "options": ["natasha", "reed", "erik", "miguel"],
+    "source": "spy"
+  },
+  {
+    "id": "quiz-clint",
+    "question": "Who goes by Hawkeye in Tales of Suspense #57 (1964)?",
+    "answer": "clint",
+    "options": ["clint", "sue", "norman", "tony"],
+    "source": "archer"
+  },
+  {
+    "id": "quiz-tchalla",
+    "question": "Who goes by Black Panther in Fantastic Four #52 (1966)?",
+    "answer": "tchalla",
+    "options": ["tchalla", "charles", "otto", "steve"],
+    "source": "panther"
+  },
+  {
+    "id": "quiz-reed",
+    "question": "Which Fantastic Four member can stretch his body?",
+    "answer": "reed",
+    "options": ["reed", "jean", "peter", "thor"],
+    "source": "panther"
+  },
+  {
+    "id": "quiz-sue",
+    "question": "Who goes by Invisible Girl in Fantastic Four #1 (1961)?",
+    "answer": "sue",
+    "options": ["sue", "scott", "miles", "loki"],
+    "source": "four"
+  },
+  {
+    "id": "quiz-charles",
+    "question": "Who goes by Professor X in X-Men #1 (1963)?",
+    "answer": "charles",
+    "options": ["charles", "erik", "gwen", "stephen"],
+    "source": "xmen"
+  },
+  {
+    "id": "quiz-jean",
+    "question": "Who goes by Marvel Girl in X-Men #1 (1963)?",
+    "answer": "jean",
+    "options": ["jean", "norman", "miguel", "wanda"],
+    "source": "xmen"
+  },
+  {
+    "id": "quiz-scott",
+    "question": "Which of Xavier’s students wears a visor to control optic blasts?",
+    "answer": "scott",
+    "options": ["scott", "otto", "tony", "pietro"],
+    "source": "xmen"
+  },
+  {
+    "id": "quiz-erik",
+    "question": "Who goes by Magneto in X-Men #4 (1964)?",
+    "answer": "erik",
+    "options": ["erik", "peter", "steve", "logan"],
+    "source": "mutants"
+  },
+  {
+    "id": "quiz-norman",
+    "question": "Which industrialist takes on the Green Goblin mantle in the Raimi trilogy?",
+    "answer": "norman",
+    "options": ["norman", "miles", "thor", "wade"],
+    "source": "spider"
+  },
+  {
+    "id": "quiz-otto",
+    "question": "Which scientist controls four mechanical limbs?",
+    "answer": "otto",
+    "options": ["otto", "gwen", "loki", "bruce"],
+    "source": "octopus"
+  }
+]

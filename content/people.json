@@ -1,0 +1,152 @@
+[
+  {
+    "id": "peter",
+    "name": "Peter Parker",
+    "summary": "A science-minded New Yorker learns how far his responsibility extends.",
+    "aliases": "Spidey"
+  },
+  {
+    "id": "miles",
+    "name": "Miles Morales",
+    "summary": "A Brooklyn teenager makes an inherited name his own.",
+    "aliases": ""
+  },
+  {
+    "id": "gwen",
+    "name": "Gwen Stacy",
+    "summary": "Gwen’s role changes dramatically between worlds, from science student to masked musician.",
+    "aliases": "Ghost-Spider Spider-Gwen"
+  },
+  {
+    "id": "miguel",
+    "name": "Miguel O’Hara",
+    "summary": "A geneticist carries the spider symbol into the future.",
+    "aliases": ""
+  },
+  {
+    "id": "tony",
+    "name": "Tony Stark",
+    "summary": "An inventor brings a workshop’s worth of tools into battle.",
+    "aliases": "Ironman"
+  },
+  {
+    "id": "steve",
+    "name": "Steve Rogers",
+    "summary": "A soldier puts his convictions to the test behind a shield.",
+    "aliases": ""
+  },
+  {
+    "id": "thor",
+    "name": "Thor",
+    "summary": "An Asgardian warrior carries the weight of a royal legacy.",
+    "aliases": ""
+  },
+  {
+    "id": "loki",
+    "name": "Loki",
+    "summary": "Thor’s rival uses wit and magic to turn situations to his advantage.",
+    "aliases": ""
+  },
+  {
+    "id": "stephen",
+    "name": "Stephen Strange",
+    "summary": "A physician learns to approach problems through magic.",
+    "aliases": ""
+  },
+  {
+    "id": "wanda",
+    "name": "Wanda Maximoff",
+    "summary": "Wanda and her twin Pietro often find themselves caught between factions.",
+    "aliases": ""
+  },
+  {
+    "id": "pietro",
+    "name": "Pietro Maximoff",
+    "summary": "Wanda’s protective brother moves at extraordinary speed.",
+    "aliases": ""
+  },
+  {
+    "id": "logan",
+    "name": "Logan",
+    "summary": "A close-range fighter with a long history in Canada.",
+    "aliases": "James Howlett"
+  },
+  {
+    "id": "wade",
+    "name": "Wade Wilson",
+    "summary": "A talkative mercenary takes on dangerous contracts.",
+    "aliases": ""
+  },
+  {
+    "id": "bruce",
+    "name": "Bruce Banner",
+    "summary": "A physicist lives with a powerful transformation.",
+    "aliases": ""
+  },
+  {
+    "id": "natasha",
+    "name": "Natasha Romanoff",
+    "summary": "A spy makes observation and misdirection into weapons.",
+    "aliases": ""
+  },
+  {
+    "id": "clint",
+    "name": "Clint Barton",
+    "summary": "An archer brings precision to extraordinary conflicts.",
+    "aliases": ""
+  },
+  {
+    "id": "tchalla",
+    "name": "T’Challa",
+    "summary": "A Wakandan leader carries the mantle of the Black Panther.",
+    "aliases": ""
+  },
+  {
+    "id": "reed",
+    "name": "Reed Richards",
+    "summary": "A scientist leads a family of explorers into the unknown.",
+    "aliases": ""
+  },
+  {
+    "id": "sue",
+    "name": "Sue Storm",
+    "summary": "One of four explorers changed by cosmic radiation.",
+    "aliases": "Invisible Woman"
+  },
+  {
+    "id": "charles",
+    "name": "Charles Xavier",
+    "summary": "A teacher creates a school where mutants can train together.",
+    "aliases": ""
+  },
+  {
+    "id": "jean",
+    "name": "Jean Grey",
+    "summary": "A young student learns to direct objects with her mind.",
+    "aliases": ""
+  },
+  {
+    "id": "scott",
+    "name": "Scott Summers",
+    "summary": "A field leader channels energy through a distinctive visor.",
+    "aliases": ""
+  },
+  {
+    "id": "erik",
+    "name": "Erik Lehnsherr",
+    "summary": "A mutant master of magnetism challenges Xavier’s vision.",
+    "aliases": "Max Eisenhardt"
+  },
+  {
+    "id": "norman",
+    "name": "Norman Osborn",
+    "summary": "An industrialist with dangerous ambitions crosses paths with Peter Parker.",
+    "aliases": ""
+  },
+  {
+    "id": "otto",
+    "name": "Otto Octavius",
+    "summary": "A researcher works with a second set of mechanical limbs.",
+    "aliases": ""
+  }
+]
