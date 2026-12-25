@@ -24,6 +24,10 @@ npm run e2e
 
 The production build runs the catalogue tests and generates static pages in `out/`. Serve that folder at the origin root with directory indexes and `404.html`. For a private beta, put the host behind access control. No server database, environment variables or credentials are needed. To use an installed Edge browser in PowerShell, set `$env:PW_CHANNEL="msedge"` before running the browser tests.
 
+## Railway deployment
+
+Railway builds the root Dockerfile. The build stage installs locked dependencies, runs the tests, and validates the static export. Caddy serves only the exported site on the Railway-provided port (8080 locally). Direct links use directory indexes and missing routes return the custom 404 page.
+
 ## Editorial workflow
 
 - Edit the JSON files under `content/`. IDs must stay unique across the whole catalogue. World IDs represent continuity groups. Numeric Earth labels are scoped display names. Animated Spider-Verse entries group several worlds by film series.
